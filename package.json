@@ -22,7 +22,7 @@
     "@osaas/client-services": "^0.11.5",
     "@prisma/client": "^6.16.2",
     "aws-sdk": "^2.1692.0",
-    "axios": "^1.12.2",
+    "axios": "^1.22.0",
     "fastify": "^5.6.1",
     "hls-parser": "^0.14.0",
     "multer": "^2.0.2",
