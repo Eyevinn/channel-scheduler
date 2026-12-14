@@ -23,7 +23,7 @@
     "@prisma/client": "^6.16.2",
     "aws-sdk": "^2.1692.0",
     "axios": "^1.22.0",
-    "fastify": "^5.6.1",
+    "fastify": "^5.12.9",
     "hls-parser": "^0.14.0",
     "multer": "^2.0.2",
     "prisma": "^6.16.2",
