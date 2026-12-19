@@ -1,6 +1,6 @@
 # Channel Scheduler
 
-A web-based interface for scheduling and managing video content for [Eyevinn Channel Engine](https://app.osaas.io/browse/channel-engine) instances. This application provides a professional broadcast-style rundown interface for creating and managing linear TV channel schedules.
+A web-based interface for scheduling and managing video content for [Eyevinn Channel Engine](https://www.liivo.ai/service/channel-engine.html) instances. This application provides a professional broadcast-style rundown interface for creating and managing linear TV channel schedules.
 
 ![Channel Scheduler Interface](screenshot.png)
 
@@ -50,7 +50,7 @@ For local development or self-hosted deployments, follow the setup instructions 
 
 - Node.js 16+ and npm
 - OSC (Open Source Cloud) account for Channel Engine management (optional but recommended)
-- [Eyevinn Channel Engine](https://app.osaas.io/browse/channel-engine) instances (can be created automatically)
+- [Eyevinn Channel Engine](https://www.liivo.ai/service/channel-engine.html) instances (can be created automatically)
 
 ## Setup
 
@@ -90,7 +90,7 @@ S3_QUEUE_SIZE="4"               # Number of concurrent S3 upload parts (default:
 
 To enable automatic Channel Engine management, obtain your OSC access token:
 
-1. Go to [OSC Dashboard](https://app.osaas.io/)
+1. Go to [OSC Dashboard](https://cloud.liivo.ai/)
 2. Navigate to **Settings > Access Tokens**
 3. Create a new access token with Channel Engine permissions
 4. Add the token to your `.env` file as `OSC_ACCESS_TOKEN`
@@ -149,7 +149,7 @@ The system automatically:
 If you prefer manual control or don't have OSC integration:
 
 1. **Create Channel Engine Instance**:
-   - Go to [OSC Channel Engine](https://app.osaas.io/browse/channel-engine)
+   - Go to [OSC Channel Engine](https://www.liivo.ai/service/channel-engine.html)
    - Create instance with name matching your channel (alphanumeric only)
    - Configure webhook URL: `https://your-domain.com/webhook/nextVod`
 
